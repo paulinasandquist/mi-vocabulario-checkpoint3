@@ -1,0 +1,167 @@
+{
+  "app": "Mi Vocabulario",
+  "sprak": {
+    "fran": "svenska",
+    "till": "spanska"
+  },
+  "nivaer": [
+    {
+      "kod": "A1",
+      "namn": "Kom igång",
+      "lektioner": [
+        {
+          "id": 101,
+          "titel": "Hälsa och presentera dig",
+          "kategori": "Kommunikation",
+          "ordning": 1,
+          "glosor": [
+            {
+              "id": 1001,
+              "spanska": "Buenos días",
+              "svenska": "God morgon",
+              "ordklass": "fras",
+              "exempel": {
+                "spanska": "Buenos días, Elena.",
+                "svenska": "God morgon, Elena."
+              }
+            },
+            {
+              "id": 1002,
+              "spanska": "Me llamo",
+              "svenska": "Jag heter",
+              "ordklass": "uttryck",
+              "exempel": {
+                "spanska": "Me llamo Lucía.",
+                "svenska": "Jag heter Lucía."
+              }
+            }
+          ],
+          "ovning": {
+            "typ": "flerval",
+            "fraga": "Vad betyder 'Buenos días'?",
+            "alternativ": [
+              "God morgon",
+              "God natt",
+              "Vi ses"
+            ],
+            "rattSvar": 0
+          },
+          "tillganglig": true
+        },
+        {
+          "id": 102,
+          "titel": "Mat och dryck",
+          "kategori": "Vardag",
+          "ordning": 2,
+          "glosor": [
+            {
+              "id": 1003,
+              "spanska": "La manzana",
+              "svenska": "Äpplet",
+              "ordklass": "substantiv",
+              "exempel": {
+                "spanska": "Quiero una manzana roja.",
+                "svenska": "Jag vill ha ett rött äpple."
+              }
+            },
+            {
+              "id": 1004,
+              "spanska": "El agua",
+              "svenska": "Vattnet",
+              "ordklass": "substantiv",
+              "exempel": {
+                "spanska": "El agua está fría.",
+                "svenska": "Vattnet är kallt."
+              }
+            }
+          ],
+          "ovning": {
+            "typ": "oversattning",
+            "fraga": "Översätt 'La manzana' till svenska.",
+            "rattSvar": "Äpplet"
+          },
+          "tillganglig": false
+        }
+      ]
+    },
+    {
+      "kod": "A2",
+      "namn": "Bygg vidare",
+      "lektioner": [
+        {
+          "id": 201,
+          "titel": "Vardagsrutiner",
+          "kategori": "Reflexiva verb",
+          "ordning": 1,
+          "glosor": [
+            {
+              "id": 2001,
+              "spanska": "Despertarse",
+              "svenska": "Att vakna",
+              "ordklass": "reflexivt verb",
+              "exempel": {
+                "spanska": "Me despierto temprano los lunes.",
+                "svenska": "Jag vaknar tidigt på måndagar."
+              }
+            },
+            {
+              "id": 2002,
+              "spanska": "Acostarse",
+              "svenska": "Att lägga sig",
+              "ordklass": "reflexivt verb",
+              "exempel": {
+                "spanska": "Nos acostamos después de cenar.",
+                "svenska": "Vi lägger oss efter middagen."
+              }
+            }
+          ],
+          "ovning": {
+            "typ": "flerval",
+            "fraga": "Vilket verb betyder 'att lägga sig'?",
+            "alternativ": [
+              "Levantarse",
+              "Acostarse",
+              "Vestirse"
+            ],
+            "rattSvar": 1
+          },
+          "tillganglig": false
+        },
+        {
+          "id": 202,
+          "titel": "Planera en resa",
+          "kategori": "Resor",
+          "ordning": 2,
+          "glosor": [
+            {
+              "id": 2003,
+              "spanska": "El billete",
+              "svenska": "Biljetten",
+              "ordklass": "substantiv",
+              "exempel": {
+                "spanska": "He comprado un billete de tren.",
+                "svenska": "Jag har köpt en tågbiljett."
+              }
+            },
+            {
+              "id": 2004,
+              "spanska": "Reservar",
+              "svenska": "Att boka",
+              "ordklass": "verb",
+              "exempel": {
+                "spanska": "Vamos a reservar una habitación.",
+                "svenska": "Vi ska boka ett rum."
+              }
+            }
+          ],
+          "ovning": {
+            "typ": "oversattning",
+            "fraga": "Översätt 'Reservar' till svenska.",
+            "rattSvar": "Att boka"
+          },
+          "tillganglig": false
+        }
+      ]
+    }
+  ]
+}
